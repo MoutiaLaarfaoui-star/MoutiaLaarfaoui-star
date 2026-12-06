@@ -18,14 +18,13 @@
 
 ---
 
-## 📊 GitHub Stats
+## 💻 Tech Stack
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MoutiaLaarfaoui-star&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoutiaLaarfaoui-star&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Top languages" />
-
-</div>
+<p align="left">
+ 
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,go,python,git,github,vscode" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+</p>
 
 ---
 
