@@ -14,8 +14,7 @@
 
 | Période | Formation | Établissement |
 |---------|-----------|---------------|
-| 20XX – Présent | Développeur Web Full Stack | **YouCode – UM6P**, Maroc |
-| 20XX – 20XX | [Ton diplôme / Baccalauréat] | [Ton lycée / école], [Ville] |
+| 2026 – Présent | Développeur Web Full Stack | **YouCode – UM6P**, Maroc 
 
 ---
 
